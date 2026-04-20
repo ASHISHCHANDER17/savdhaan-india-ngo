@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Savdhaan India NGO</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* --- SIRF LOGIN PAGE KE LIYE CSS --- */
+        
+        body {
+            /* Ek halka sa professional pattern background */
+            background-color: #f4f7f6;
+            background-image: url('https://www.transparenttextures.com/patterns/az-subtle.png');
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Navbar styles ko is page ke liye set karna */
+        .navbar {
+            background-color: #ffffff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .navbar .logo {
+            color: #ff9933; /* Saffron logo */
+            font-size: 26px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        /* Login Form ka main container */
+        .login-page-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 85vh; /* Poori height cover karega Navbar ke niche */
+            padding: 20px;
+        }
+
+        /* Login Card (Central Box) */
+        .login-card {
+            background-color: #ffffff;
+            padding: 50px 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1); /* Sundar shadow effect */
+            width: 100%;
+            max-width: 420px; /* Thoda professional size */
+            text-align: center;
+        }
+
+        /* Heading Style */
+        .login-card h2 {
+            color: #2c3e50; /* Dark blue corporate color */
+            margin-bottom: 10px;
+            font-size: 32px;
+            font-weight: 700;
+        }
+
+        /* Sub-heading text */
+        .login-card p {
+            color: #7f8c8d;
+            margin-bottom: 40px;
+            font-size: 16px;
+        }
+
+        /* Form styling */
+        .form-group {
+            text-align: left;
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #34495e;
+            font-size: 15px;
+        }
+
+        /* Input boxes styling */
+        .form-group input {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e0e6ed;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            box-sizing: border-box; /* padding fix ke liye */
+        }
+
+        /* Input box par jab click karein */
+        .form-group input:focus {
+            border-color: #007bff; /* Blue border */
+            box-shadow: 0 0 10px rgba(0,123,255,0.1);
+            outline: none;
+        }
+
+        /* Login Button Styling */
+        .login-btn {
+            background-color: #007bff; /* NGO main Blue color */
+            color: #ffffff;
+            border: none;
+            padding: 15px;
+            width: 100%;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            margin-top: 10px;
+        }
+
+        /* Button hover effect */
+        .login-btn:hover {
+            background-color: #0056b3; /* Darker blue on hover */
+        }
+
+        /* Create new account link footer */
+        .register-link {
+            margin-top: 30px;
+            font-size: 15px;
+            color: #7f8c8d;
+        }
+
+        .register-link a {
+            color: #ff9933; /* Saffron color link */
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .register-link a:hover {
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <a href="index.html" class="logo">Savdhaan India</a>
+    </div>
+
+    <div class="login-page-container">
+        
+        <div class="login-card">
+            
+            <h2>Welcome Back</h2>
+            <p>Please login to access your NGO volunteer account.</p>
+            
+            <form action="login_process.php" method="POST">
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="enter your registered email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="enter your password" required>
+                </div>
+
+                <button type="submit" class="login-btn">Secure Login</button>
+            
+            </form>
+            
+            <p class="register-link">
+                Don't have an account? <a href="register.html">Register Now</a>
+            </p>
+            
+        </div>
+        
+    </div>
+
+</body>
+</html>
